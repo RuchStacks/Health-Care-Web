@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+    
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-2 dash-col">
+           <ul class="dash-list ">
+        <li ><i class ="bi bi-house mx-4"></i><a class="text-decoration-none  text-dark "  href="">Home</a></li>
+        <li class="bg-primary text-white py-2 rounded"><i class="bi bi-calendar-event mx-4 "></i><a  class="text-decoration-none text-white"  href="">Appointment</a> </li>
+        <li><i class="bi bi-telephone mx-4"></i><a  class="text-decoration-none  text-dark" href="" >Call Doctor</a> </li>
+        <li><i class="bi bi-book mx-4"></i><a  class="text-decoration-none  text-dark"  href="">Health Records</a> </li>
+
+      </ul>
+</div>
+
+<!-- navbar -->
+        <div class="col-md-10" style="z-index:200; position: relative;">
+           <nav class="navbar navbar-expand-lg bg-primary position-relative rounded py-3">
+           <div class="container-fluid d-flex align-items-center">
+            <div class="d-flex flex-column mx-2">
+             <p class="mb-0 text-white">Hi Aditi Mone,</p>
+             <span class="text-warning">Welcome Back!</span>
+             </div>
+                <form class="d-flex align-items-center " id="srec" role="search">
+        <input class="form-control  rounded-5 py-2  " id="search" type="search" placeholder="type to search" aria-label="Search"/>
+        <button class="btn btn-outline-success rounded-circle bg-white position-absolute "  id="searchbtn"  type="submit"><i class="bi bi-search"></i></button>
+      </form>
+    
+      <div class="d-flex align-items-center">
+<i class="bi bi-bell-fill text-center text-white mx-5"></i>
+<img src="https://assets.vogue.in/photos/5d288836e2f0130008fa5d30/1:1/w_1080,h_1080,c_limit/model%20nidhi%20sunil.jpg" alt="" class="img-fluid rounded-circle object-fit-cover"  style="width:50px;height: 50px;">
+<span class="text-white mx-2">Aditi Mone</span>
+<i class="bi bi-chevron-down text-white"></i>
+<i class="bi bi-gear-fill text-white mx-4"></i>
+
+</div>
+</div>
+
+         
+      </nav>
+
+      <div class="main-content">
+        <div class="d-flex">
+          <button class="w-50 my-4 rounded-5 Btn1 mx-1 py-2">Upcoming Appoinment</button>
+          <button class="w-50  my-4 rounded-5 Btn2  py-2">Past Appoinment</button>
+        </div>
+
+        <h6 class="appoinment-title">Upcoming Appoinments</h6>
+        <p class="fw-light appoinment-date">Today - 01 April 2025</p>
+
+        <div class="container">
+          <div class="row" id="appointmentsRow">
+          <!-- <div class="card ">
+            <div class="d-flex px-3 py-2">
+        <img  class="dr my-2"  src="https://img.freepik.com/free-photo/young-sensitive-man-thinking_23-2149459728.jpg?semt=ais_hybrid&w=740&q=80" alt="" style="width: 100px; height: 100px; object-fit: cover;">
+        <div class="mx-2">
+        <h3>Dr. Sumit Raut</h3>
+        <p>MMBS,MD(Gerneral Physician)</p>
+        <p> 8 Years Experience</p>
+        <p>4.1/5(2,345)</p>
+        </div>
+        
+              <span><i class="bi bi-clock mx-2"></i>Payment Pending</span>
+              </div>
+              <div class="d-flex align-items-center text-center">
+<p class="mx-4"><i class="bi bi-camera-video-fill text-primary mx-2  fs-4"></i> Video Call- <span class="text-success">Confirmed</span></p>
+<p class="mx-4" > <i class="bi bi-calendar-event-fill text-success mx-2 fs-4"></i>01 April 25</p>
+<p class="mx-4"> <i class="bi bi-clock-fill  text-primary mx-2   fs-4"></i>10.00AM</p>
+</div>
+
+          </div> -->
+ 
+        </div>
+    
+      </div>
+    </div>
+    <div class="col-12 d-flex justify-content-end mt-4">
+  <button class="btn btn-primary roundrd me-3 mt-4">Back New Appoinment</button>
+  </div>
+  </div>
+
+
+
+
+
+
+
+      
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

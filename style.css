@@ -1,0 +1,71 @@
+#search{
+    background-color: blue;
+    color: white;
+    border: none;
+    width: 420px;
+
+
+}
+
+#search::placeholder{
+    color: rgba(255, 255, 255, 0.755);
+}
+#searchbtn{
+    margin-left:375px;
+}
+
+#srec{
+    margin-right: 100px;
+}
+.dash-col{
+   background-color: #DFE7FF;
+   min-height: 100vh;
+   height: 100%;
+   position:sticky;
+   top:0;
+   z-index: 100;
+}
+
+.dash-list li{ list-style: none;
+    margin-top:25px;
+
+}
+.dash-list{
+    margin-top:150px;
+
+}
+
+
+.Btn1{
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.Btn2{
+    background-color: #DFE7FF;
+    border: none;
+    color: blue;
+}
+
+
+
+.active-btn{
+    background-color: blue;
+    color: white;
+}
+
+.inactive-btn{
+    background-color: #DFE7FF;
+    color: blue;
+}
+ 
+.pay{
+    margin-left:90px;
+    margin-bottom: 100px;
+}
+
+
+.experience{
+    color: blueviolet;
+}
